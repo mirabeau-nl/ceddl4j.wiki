@@ -52,7 +52,26 @@ Ceddl4j allows you to build a CEDDL data layer from Java code. It provides a ‘
 
 The data layer from the example above can be created with the following code:
 
-
+    final DigitalData ddb = DigitalData.create("ProductDetailPageNikonCamera-Staging")
+    .page()
+    .pageInfo()
+    .pageID("Nikon Camera")
+    .destinationURL("http://mysite.com/products/NikonCamera.html")
+    .endPageInfo()
+    .addPrimaryCategory("Cameras")
+    .addCategory("subCategory1", "Nikon")
+    .addCategory("pageType", "ProductDetail")
+    .addAttribute("Seasonal", "Christmas")
+    .endPage()
+    .addProduct()
+    .productInfo()
+    .productName("Nikon SLR Camera")
+    .sku("sku12345")
+    .manufacturer("Nikon")
+    .endProductInfo()
+    .addPrimaryCategory("Cameras")
+    .addAttribute("productType", "Special Offer")
+    .endProduct();
 
 
 For more information, documentation, more examples and the source code, please see the page on Github.

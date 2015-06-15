@@ -72,7 +72,7 @@ Below an example CEDDL data layer with page and product information:
 	  ]
 	}
 
-The elements in blue are reserved in the standard. The elements in grey are extensions which are not part of the standard. When implementing CEDDL you are free to add elements as needed.
+Some of the elements in the example above are reserved in the standard. Other elements are extensions which are not part of the standard. When implementing CEDDL you are free to add elements as needed.
 
 The CEDDL specification was created by the W3C Customer Experience Digital Data Community Group. This is a community group within W3C meaning the specification doesn’t have the same status as an official W3C specification, but the specification has been created by employees of leading web analytics, tag management and other online marketing tools, like IBM, Google and Adobe.
 
@@ -106,9 +106,9 @@ The data layer from the example above can be created with the following code:
     .endProduct();
 
 
-For more information, documentation, more examples and the source code, please see the page on Github.
+For more information, documentation, more examples and the source code, please see the page on [Github](https://github.com/mirabeau-nl/ceddl4j).
 
-We have also published Ceddl4j to the Maven Central Repository, so anyone can easily add it to their project. You can find the dependency information on the Github page.
+We have also published Ceddl4j to the Maven Central Repository, so anyone can easily add it to their project. You can find the dependency information on the [Github](https://github.com/mirabeau-nl/ceddl4j) page.
 
 
 

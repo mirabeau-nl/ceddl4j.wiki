@@ -84,7 +84,7 @@ Ceddl4j allows you to build a CEDDL data layer from Java code. It provides a ‘
 
 The data layer from the example above can be created with the following code:
 
-    final DigitalData ddb = DigitalData.create("ProductDetailPageNikonCamera-Staging")
+    DigitalData ddb = DigitalData.create("ProductDetailPageNikonCamera-Staging")
     .page()
     .pageInfo()
     .pageID("Nikon Camera")

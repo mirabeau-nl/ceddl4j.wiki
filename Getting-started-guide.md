@@ -14,7 +14,7 @@ We create a data layer object, a page sub object and a pageInfo sub object. On t
 To get the data layer contents as a Java String, simply call the toString() method on the DigitalData object.
 A couple more examples can be found [here](https://github.com/mirabeau-nl/ceddl4j/tree/master/src/examples/java/nl/mirabeau/ceddl4j/examples/basic).
 
-Basically this is all you need to know to use Ceddl4j. You can find all fields which you can set this way in both the Ceddl4j [JavaDoc](http://javadoc.io/doc/nl.mirabeau/ceddl4j/)and the Ceddl specification.
+Basically this is all you need to know to use Ceddl4j. You can find all fields which you can set this way in both the Ceddl4j [JavaDoc](http://javadoc.io/doc/nl.mirabeau/ceddl4j/) and the Ceddl specification.
 
 ## 2. Adding custom fields
 
@@ -32,4 +32,18 @@ The Ceddl specification allows you to add custom fields to any Object. Ceddl4j p
 ## 3. Attributes and categories
 
 Attributes and categories can be used just like regular Objects:
+
+    DigitalData ddb = DigitalData.create()
+        .page()
+        .attributes()
+        .attribute("country", "us")
+        .endAttributes()
+        .category()
+        .primaryCategory("FAQ pages")
+        .category("subCategory1", "ProductInfo")
+        .endCategory()
+        .endPage();
+
+Since attributes and categories are used a lot, Ceddl4j also offers a short-hand syntax:
+
 

@@ -46,4 +46,11 @@ Attributes and categories can be used just like regular Objects:
 
 Since attributes and categories are used a lot, Ceddl4j also offers a short-hand syntax:
 
+    DigitalData ddbshort = DigitalData.create()
+        .page()
+        .addAttribute("country", "us")
+        .addPrimaryCategory("FAQ pages")
+        .addCategory("subCategory1", "ProductInfo")
+        .endPage();
+
 

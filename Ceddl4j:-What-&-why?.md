@@ -38,7 +38,39 @@ The CEDDL specification consists of a standard design for a website data layer. 
 * Who is the visitor?
 
 Below an example CEDDL data layer with page and product information:
-<picture goes here>
+
+	digitalData = {
+	  "pageInstanceID": "ProductDetailPageNikonCamera-Staging",
+	  "page": {
+	    "pageInfo": {
+	      "pageID": "Nikon Camera",
+	      "destinationURL": "http://mysite.com/products/NikonCamera.html"
+	    },
+	    "category": {
+	      "primaryCategory": "Cameras",
+	      "subCategory1": "Nikon",
+	      "pageType": "ProductDetail"
+	    },
+	    "attributes": {
+	      "Seasonal": "Christmas"
+	    }
+	  },
+	  "product": [
+	    {
+	      "productInfo": {
+	        "productName": "Nikon SLR Camera",
+	        "sku": "sku12345",
+	        "manufacturer": "Nikon"
+	      },
+	      "category": {
+	        "primaryCategory": "Cameras"
+	      },
+	      "attributes": {
+	        "productType": "Special Offer"
+	      }
+	    }
+	  ]
+	}
 
 The elements in blue are reserved in the standard. The elements in grey are extensions which are not part of the standard. When implementing CEDDL you are free to add elements as needed.
 

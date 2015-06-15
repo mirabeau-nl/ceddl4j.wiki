@@ -54,4 +54,13 @@ Since attributes and categories are used a lot, Ceddl4j also offers a short-hand
         .addCategory("subCategory1", "ProductInfo")
         .endPage();
 
+## 4. Adding Security objects
 
+You can add CEDDL security Objects directly after adding an Object.
+
+ 
+This isn’t supported (yet) for the shorthand attributes and categories syntax. But you can use the normal syntax instead. 
+
+Also note that Ceddl4j only generates the data layer. It’s doesn’t offer methods to enforce these security settings.  
+
+The [examples](https://github.com/mirabeau-nl/ceddl4j/tree/master/src/examples/java/nl/mirabeau/ceddl4j/examples/privacysecurity) folder in the project includes a more extensive example. 

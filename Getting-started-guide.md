@@ -1,3 +1,4 @@
+Welcome to the Ceddl4j getting started guide. If you are unfamiliar with CEDDL, please first read our [introduction article](https://github.com/mirabeau-nl/ceddl4j/wiki/Ceddl4j%3A-What-%26-why%3F) and [the CEDDL specification](http://www.w3.org/2013/12/ceddl-201312.pdf).
 
 ## 1. Hello world example
 

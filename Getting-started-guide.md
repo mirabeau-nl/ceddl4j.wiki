@@ -80,4 +80,17 @@ This isn’t supported (yet) for the shorthand attributes and categories syntax.
 
 Also note that Ceddl4j only generates the data layer. It’s doesn’t offer methods to enforce these security settings.  
 
-The [examples](https://github.com/mirabeau-nl/ceddl4j/tree/master/src/examples/java/nl/mirabeau/ceddl4j/examples/privacysecurity) folder in the project includes a more extensive example. 
+The privacy object which defines the access categories works like any regular Ceddl4j Object. 
+
+    DigitalData ddb = DigitalData.create()
+		.privacy()
+		.addDefaultAccessCategory()
+		.domains("nonexistent-store.com", "audit.com")
+		.endAccessCategory()
+		.addAccessCategory()
+		.categoryName("Analytics")
+		.domains("calc.com")
+		.endAccessCategory()
+		.endPrivacy()
+
+

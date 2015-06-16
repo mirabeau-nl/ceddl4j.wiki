@@ -93,7 +93,20 @@ The privacy object which defines the access categories works like any regular Ce
 		.endAccessCategory()
 		.endPrivacy()
 
-## 5. Extending the specification with new Objects
+## 5. Using the Digital Data setters
+
+For building the data layer in a more modular way you a also create the sub objects directly and call the setters on the DigitalData Object. 
+
+    Page page = new Page()
+	.pageInfo()
+	.pageID("Hello World")
+	.endPageInfo();
+		
+   DigitalData ddb = DigitalData.create()
+        .setPage(page);
+
+
+## 6. Extending the specification with new Objects
 
 Sometimes adding custom fields to existing attributes isn’t enough, but you want to add new Objects. The CEDDL specification includes an example (HealthCare insurance) that adds 3 custom objects (Member, Application and Plan).
 

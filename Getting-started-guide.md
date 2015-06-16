@@ -102,7 +102,7 @@ For building the data layer in a more modular way you a also create the sub obje
 	.pageID("Hello World")
 	.endPageInfo();
 		
-   DigitalData ddb = DigitalData.create()
+    DigitalData ddb = DigitalData.create()
         .setPage(page);
 
 

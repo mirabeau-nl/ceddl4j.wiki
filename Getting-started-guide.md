@@ -64,14 +64,14 @@ You can add CEDDL security Objects directly after adding an Object.
 		.productInfo()
 		.productName("Example product name")
 		.security("Analytics", "Personalisation") // Make productName only available to
-                                                          // the Default, Analytics and
-                                                          // Personalisation access categories
+                                                  // the Default, Analytics and
+                                                  // Personalisation access categories
 		.description("Example description")
 		.security("Analytics")    // Make description only available to the
-                                          // Default and Analytics access categories
+                                  // Default and Analytics access categories
 		.productURL("http://www.exampleproducturl.com")
 		.defaultSecurity() // Make productURL only available to
-                                   // the Default access category
+                           // the Default access category
 		.endProductInfo()
 		.endItem()
 		.endCart();

@@ -58,6 +58,21 @@ Since attributes and categories are used a lot, Ceddl4j also offers a short-hand
 
 You can add CEDDL security Objects directly after adding an Object.
 
+    DigitalData ddb = DigitalData.create()
+		.cart()
+		.addItem()
+		.productInfo()
+		.productName("Example product name")
+		.security("Analytics", "Personalisation") // Make productName only available to the Default,
+                                                          // Analytics and Personalisation access categories
+		.description("Example description")
+		.security("Analytics")    // Make description only available to the Default
+                                          // and Analytics access categories
+		.productURL("http://www.exampleproducturl.com")
+		.defaultSecurity() // Make productURL only available to the Default access category
+		.endProductInfo()
+		.endItem()
+		.endCart();
  
 This isn’t supported (yet) for the shorthand attributes and categories syntax. But you can use the normal syntax instead. 
 

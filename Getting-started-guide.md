@@ -95,7 +95,7 @@ The privacy object which defines the access categories works like any regular Ce
 
 ## 5. Using the Digital Data setters
 
-For building the data layer in a more modular way you a also create the sub objects directly and call the setters on the DigitalData Object. 
+For building the data layer in a more modular way, you can also create the sub objects directly and call the setters on the DigitalData Object. 
 
     Page page = new Page()
 	.pageInfo()

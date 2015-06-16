@@ -93,4 +93,12 @@ The privacy object which defines the access categories works like any regular Ce
 		.endAccessCategory()
 		.endPrivacy()
 
+## 5. Extending the specification with new Objects
+
+Sometimes adding custom fields to existing attributes isn’t enough, but you want to add new Objects. The CEDDL specification includes an example (HealthCare insurance) that adds 3 custom objects (Member, Application and Plan).
+
+Ceddl4j provides a CustomObject base class for these custom objects. You also need to extend the DigitalData Object to add the custom objects.
+
+Or implementation of the HealthCare Insurance example can be found in the [examples](https://github.com/mirabeau-nl/ceddl4j/tree/master/src/examples/java/nl/mirabeau/ceddl4j/examples/healthcare) folder.
+
 

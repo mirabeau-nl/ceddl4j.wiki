@@ -1,6 +1,6 @@
 Ceddl4j is a Java API for generating a website data layer compliant with the Customer Experience Digital Data Layer (CEDDL) specification.
 
-## Ok, cool! But what is a website data layer and CEDDL?
+### Ok, cool! But what is a website data layer and CEDDL?
 
 Before I can answer this question let’s go back a little bit. Most modern website do include some sort of web analytics tool like for example Google Analytics or Adobe Analytics (aka Omniture SiteCatalyst).
 
@@ -11,7 +11,7 @@ Very often a TMS is considered just a tool to easily implement and change your w
 Almost every marketing tool (as-a-service) can be integrated on a website via a TMS. In a blog article last year a new name for this category of tools was proposed: ‘Marketing middleware’
 (See http://chiefmartec.com/2014/06/tag-management-software-marketing-middleware/)
 
-## Marketing middleware?
+### Marketing middleware?
 
 Middleware is software designed to connect different systems, for example a message queue or enterprise service bus. A TMS has the same role: connect different marketing tools to your website.
 
@@ -21,13 +21,13 @@ Often this is solved with ‘HTML’ scraping. For example the product name is f
 
 (Certain Middleware also works this way: IBM sells middleware that ‘sceen scrapes’ data from mainframe terminals.)
 
-## The website data layer as your website’s marketing API
+### The website data layer as your website’s marketing API
 
 A website data layer is an alternative for ‘HTML’ scraping. The data layer provides data in an agreed format to the TMS. The data layer is kept completely separate from the information the visitor sees. This means the website can be changed without risk of breaking any marketing tool. Effectively this makes the data layer into your website’s (marketing tools) API.
 
 From a technical point of view a data layer is implemented in a JavaScript object.
 
-## What is CEDDL?
+### What is CEDDL?
 
 The CEDDL specification consists of a standard design for a website data layer. The specification addresses (almost) everything needed to describe a visitor’s visit to a website, including:
 * Which page does the visitor visit?
@@ -78,7 +78,7 @@ The CEDDL specification was created by the W3C Customer Experience Digital Data 
 
 The complete CEDDL 1.0 specification from December 2013 can be found at: http://www.w3.org/2013/12/ceddl-201312.pdf
 
-# Ok, so what can I do with Ceddl4j?
+### Ok, so what can I do with Ceddl4j?
 
 Ceddl4j allows you to build a CEDDL data layer from Java code. It provides a ‘fluent’ API for this.
 

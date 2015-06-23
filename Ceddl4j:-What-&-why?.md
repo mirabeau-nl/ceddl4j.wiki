@@ -1,4 +1,4 @@
-Ceddl4j is a Java API for generating a website data layer compliant with the Customer Experience Digital Data Layer (CEDDL) specification.
+Ceddl4j is a Java component for generating a website data layer compliant with the Customer Experience Digital Data Layer (CEDDL) specification.
 
 ### Ok, cool! But what is a website data layer and CEDDL?
 
@@ -21,7 +21,7 @@ Often this is solved with ‘HTML’ scraping. For example the product name is f
 
 (Certain Middleware also works this way: IBM sells middleware that ‘sceen scrapes’ data from mainframe terminals.)
 
-### The website data layer as your website’s marketing API
+### A website data layer as your website’s marketing API
 
 A website data layer is an alternative for ‘HTML’ scraping. The data layer provides data in an agreed format to the TMS. The data layer is kept completely separate from the information the visitor sees. This means the website can be changed without risk of breaking any marketing tool. Effectively this makes the data layer into your website’s (marketing tools) API.
 
@@ -106,10 +106,9 @@ The data layer from the example above can be created with the following code:
     .endProduct();
 
 
-For more information, documentation, more examples and the source code, please see the page on [Github](https://github.com/mirabeau-nl/ceddl4j).
+For more information, documentation, more examples and the source code, please see the page on [Github](https://github.com/mirabeau-nl/ceddl4j). Also read the [Getting started guide](https://github.com/mirabeau-nl/ceddl4j/wiki/Getting-started-guide)
 
 We have also published Ceddl4j to the Maven Central Repository, so anyone can easily add it to their project. You can find the dependency information on the [Github](https://github.com/mirabeau-nl/ceddl4j) page.
-
 
 
 
